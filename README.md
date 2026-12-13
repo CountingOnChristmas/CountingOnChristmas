@@ -9,7 +9,7 @@
 
   <div align="center">
     Hello! My name is May.
-    I'm 16, pansexual, I go by She/Her, and I have ADHD, anger issues, and depression. I love cuddles, baby hippos, and listening to music! I'm an X fictionkin (I'm X, trust me. IDM doubles tho!), and I mainly yumeship with Four from BFB.
+    I'm pansexual, I go by She/Her, and I have ADHD, anger issues, and depression. I love cuddles, baby hippos, and listening to music! I'm an X fictionkin (I'm X, trust me. IDM doubles tho!), and I mainly yumeship with Four from BFB.
   </div>
 </details>
 
