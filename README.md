@@ -2,7 +2,52 @@
 
 ![image alt](https://github.com/X-VariabIe/X-VariabIe/blob/38a725deacab5d17e933b920f4299ade85e69802/four-bfdi-four.gif)
 
+<p align="center">
+<details>
+<summary><ins> ~· ♡ About me! </ins></summary>
+</p>
 
+  <div align="center">
+    Hello! My name is May.
+    I'm 16, pansexual, I go by She/Her, and I have ADHD, anger issues, and depression. I love cuddles, baby hippos, and listening to music! I'm an X fictionkin (I'm X, trust me. IDM doubles tho!), and I mainly yumeship with Four from BFB.
+  </div>
+</details>
+
+
+<p align="center">
+<details>
+<summary><ins> 𓂃ෆ˚ BYI </ins></summary>
+</p>
+
+  <div align="center">
+    Before you interact, I'm very shy at first and I would most likely just not talk at all unless you've started a conversation with me. IWEC!!! I'm sensitive when it comes to making new friends or wtv. And sometimes, I would likely send the most random whispers ever to society, just ignore it... IDK!
+  </div>
+</details>
+
+
+ <p align="center">
+<details>
+<summary><ins> 。°˖♡ DNI </ins></summary>
+</p>
+
+  <div align="center"> 
+    
+   1. Homophobe + Transphobe..
+    
+   2. Pedo + Zoo..
+    
+   3. N@zis..
+  
+   4. Those type of ragebaiters who says "I LOVE MINORS!" or wtv like ew?..
+
+   5. Makes sexual/r@pe jokes..
+
+  STILL A WIP, I COULDN'T THINK MUCH MORE, BAI!
+</details>
+
+
+[My Atabook](http://x-variablee.atabook.org)   ⋆⸜⋆⸜   ⸝⋆⸝⋆
+ [My StrawPage](https://xthevariable.straw.page/)
 <!--
 **X-VariabIe/X-VariabIe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
