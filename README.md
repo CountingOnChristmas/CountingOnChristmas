@@ -1,6 +1,14 @@
+<div align="center">
+
 [![Visitors](https://api.visitorbadge.io/api/visitors?path=X-VariabIe&label=%E2%99%A1%CB%96%20%E2%8A%B9%20Algebraliens&labelColor=%23cc8312&countColor=%23f0b354&style=plastic&labelStyle=upper)](https://visitorbadge.io//status?path=X-VariabIe)
 
+<div align="center">
+  
 ![image alt](https://github.com/X-VariabIe/X-VariabIe/blob/38a725deacab5d17e933b920f4299ade85e69802/four-bfdi-four.gif)
+
+<div align="center">
+  
+![image alt](https://github.com/CountingOnChristmas/CountingOnChristmas/blob/ef489a47c4fe1aab5aa50711ffb240782514cbe4/tumblr_06649e485e73d63b14c96eaebd7528e0_b7e45fc7_500.png)
 
 <div align="center">
 <details>
