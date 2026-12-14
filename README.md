@@ -2,7 +2,7 @@
 
 ![image alt](https://github.com/X-VariabIe/X-VariabIe/blob/38a725deacab5d17e933b920f4299ade85e69802/four-bfdi-four.gif)
 
-<p align="center">
+<div align="center">
 <details>
 <summary><ins> ~· ♡ About me! </ins></summary>
 </p>
@@ -42,12 +42,14 @@
 
    5. Makes sexual/r@pe jokes..
 
+   6. Racists..
+
   STILL A WIP, I COULDN'T THINK MUCH MORE, BAI!
 </details>
 
 
-[My Atabook](http://x-variablee.atabook.org)   ⋆⸜⋆⸜   ⸝⋆⸝⋆
- [My StrawPage](https://xthevariable.straw.page/)
+[My Atabook](http://x-variablee.atabook.org)  ⋆⸜⋆⸜   ⸝⋆⸝⋆ 
+   [My StrawPage](https://xthevariable.straw.page/)
 <!--
 **X-VariabIe/X-VariabIe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
