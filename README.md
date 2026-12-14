@@ -58,6 +58,8 @@
 
 [My Atabook](http://x-variablee.atabook.org)  ⋆⸜⋆⸜   ⸝⋆⸝⋆ 
    [My StrawPage](https://xthevariable.straw.page/)
+
+   ![image alt](https://github.com/CountingOnChristmas/CountingOnChristmas/blob/a5d4e7db63adb1fb8cfb5f6af47425553bb252d3/tumblr_b5cf438f2d9700dd6978cdd2735ce897_3c689308_100.webp)
 <!--
 **X-VariabIe/X-VariabIe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
