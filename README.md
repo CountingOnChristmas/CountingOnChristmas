@@ -1,4 +1,8 @@
 <div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=♪+And+I+want+everyone+to+get+along+and+have+some+fun!+♪&color=FFF40D&font=Roboto&width=888&center=true)](https://git.io/typing-svg)
+
+<div align="center">
   
 ![](https://komarev.com/ghpvc/?username=CountingOnChristmas&color=yellow&label=Algebraliens)
 
