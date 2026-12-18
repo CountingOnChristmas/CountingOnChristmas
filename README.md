@@ -74,7 +74,7 @@
 
 Games/TV shows: 
   
-  BFDI, Dandy's World, The Freak Circus, South Park, The Amazing Digital Circus, Fact Attack Adventures, In Stars and Time, Cookie Run Kingdom (I DON'T SUPPORT THE DEVELOPERS WHO USED AI!), SMG4, Calling All Villains, My Little Pony, Ramshackle, Doki Doki Literature Club.
+  BFDI, Dandy's World, South Park, The Amazing Digital Circus, Fact Attack Adventures, In Stars and Time, Cookie Run Kingdom (I DON'T SUPPORT THE DEVELOPERS WHO USED AI!), SMG4, Calling All Villains, My Little Pony, Ramshackle, Doki Doki Literature Club.
 
 -----
   
