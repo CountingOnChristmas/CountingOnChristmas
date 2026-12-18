@@ -56,7 +56,7 @@
 
    6. Racists.
 
-   7. AI supporters.
+   7. Trump/ICE/AI supporters.
 
    8. Anyone under 13.
 
