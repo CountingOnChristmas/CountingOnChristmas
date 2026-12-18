@@ -44,19 +44,88 @@
 
   <div align="center"> 
     
-   1. Homophobe + Transphobe..
+   1. Homophobe + Transphobe.
     
-   2. Pedo + Zoo..
+   2. Pedo + Zoo.
     
-   3. N@zis..
+   3. N@zis.
   
-   4. Those type of ragebaiters who says "I LOVE MINORS!" or wtv like ew?..
+   4. Those type of ragebaiters who says "I LOVE MINORS!" or wtv like, ew.
 
-   5. Makes sexual/r@pe jokes..
+   5. Makes sexual/r@pe jokes.
 
-   6. Racists..
+   6. Racists.
 
-  STILL A WIP, I COULDN'T THINK MUCH MORE, BAI!
+   7. AI supporters.
+
+   8. Anyone under 13.
+
+   9. Anyone over 25 or smth.
+
+   10. Trying to involve me in some BS that isn't about me.
+</details>
+
+<div align="center">
+<details>
+<summary><ins> 𓏲 ๋ ˖ Interests </ins></summary>
+</p>
+
+  <div align="center">
+
+Games/TV shows: 
+  
+  BFDI, Dandy's World, The Freak Circus, South Park, The Amazing Digital Circus, Fact Attack Adventures, In Stars and Time, Cookie Run Kingdom (I DON'T SUPPORT THE DEVELOPERS WHO USED AI!), SMG4, Calling All Villains, My Little Pony, Ramshackle, Doki Doki Literature Club.
+
+-----
+  
+Random songs/music I have in my playlist:
+
+⋆⸜⋆⸜   ⸝⋆⸝⋆
+
+The Red Means I love You - Madds Buckley
+
+Smile - Lily Allen
+
+Wild Side (Anime Version) - ALI
+
+The Last Dance - Botsu8
+
+Impacto - Enjambre
+
+おつかれSUMMER - HALCALI
+
+ Rabbit Run (Run Rabbit) - Mollie Elizabeth
+
+ Isn't That What Foes Are For? - Antony Kos
+
+ -----
+
+ Favorite song artists:
+ 
+⋆⸜⋆⸜   ⸝⋆⸝⋆
+
+ Alex G
+
+ Jack Stauber
+
+ STOMACH BOOK
+
+ The Cardigans
+
+ Gorillaz
+
+ Eminem
+
+ Insane Clone Posse
+
+ Mother Mother
+
+ TV Girl
+
+ OR3O
+
+ Linkin Park
+  </div>
 </details>
 
 
