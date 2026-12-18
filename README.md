@@ -100,7 +100,7 @@ Impacto - Enjambre
 
  -----
 
- Favorite song artists:
+ Favorite song artists/music bands:
  
 ⋆⸜⋆⸜   ⸝⋆⸝⋆
 
