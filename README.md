@@ -63,6 +63,9 @@
    9. Anyone over 25 or smth.
 
    10. Trying to involve me in some BS that isn't about me.
+
+   11. Proshippers/Darkshippers who aren't healing any sooner.
+
 </details>
 
 <div align="center">
@@ -128,6 +131,21 @@ Impacto - Enjambre
   </div>
 </details>
 
+-----
+
+<div align="center">
+<details>
+<summary><ins> moo deng. </ins></summary>
+</p>
+
+  <div align="center">
+    
+![Image alt](https://github.com/CountingOnChristmas/CountingOnChristmas/blob/d55cdf1dd4f5fdc47d9a02d19f23689d187eff56/Screenshot%202026-12-19%20145603.png)
+
+aw, so cute ^o^
+
+ </div>
+</details>
 
 [My Atabook](http://x-variablee.atabook.org)  ⋆⸜⋆⸜   ⸝⋆⸝⋆  [My StrawPage](https://xthevariable.straw.page/)  ⋆⸜⋆⸜   ⸝⋆⸝⋆   [Color My Tree](https://colormytree.me/2026/01M9TWKFHSC5B95WX9TXZ51NH4)
 
