@@ -58,13 +58,13 @@
 
    7. Trump/ICE/AI supporters.
 
-   8. Anyone under 13.
+   8. Anyone under 13. (IWEC)
 
-   9. Anyone over 25 or smth.
+   9. Anyone over 25 or smth. (IWEC)
 
    10. Trying to involve me in some BS that isn't about me.
 
-   11. Proshippers/Darkshippers who aren't healing any sooner.
+   11. Proshippers/Darkshippers who aren't healing any sooner. (IWEC?)
 
 </details>
 
