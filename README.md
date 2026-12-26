@@ -3,6 +3,7 @@
 [![Typing SVG](https://readme-typing-svg.demolab.com/?lines=♪+And+I+want+everyone+to+get+along+and+have+some+fun!+♪&color=FFF40D&font=Roboto&width=888&center=true)](https://git.io/typing-svg)
 
 I will keep my username as "CountingOnChristmas". Not because that I love Christmas, it's because it's a title of my favorite song
+
 (˶˃ ᵕ ˂˶)
 
 <div align="center">
