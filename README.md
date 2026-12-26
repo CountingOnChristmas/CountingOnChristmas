@@ -64,8 +64,6 @@
 
    10. Trying to involve me in some BS that isn't about me.
 
-   11. Proshippers/Darkshippers who aren't healing any sooner. (IWEC? just don't talk about any dark/proships around me.)
-
 </details>
 
 <div align="center">
