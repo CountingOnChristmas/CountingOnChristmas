@@ -68,6 +68,8 @@ I will keep my username as "CountingOnChristmas". Not because that I love Christ
 
    10. Trying to involve me in some BS that isn't about me.
 
+   11. Proshippers/Darkshippers.
+
 </details>
 
 <div align="center">
